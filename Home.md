@@ -1,1 +1,1 @@
-Welcome to the model190 wiki!
+1:1 Access to XMLHttpRequest at 'https://98.70.11.251:5000/translate' from origin 'http://localhost:3000' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.
